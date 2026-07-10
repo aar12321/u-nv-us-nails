@@ -1,0 +1,37 @@
+{
+  "business": "U NV US Nails",
+  "vertical": "beauty",
+  "category": "Nail salon",
+  "city": "Charlotte NC",
+  "slug": "u-nv-us-nails",
+  "art_direction": "Blush rose beauty studio; soft serif + clean body",
+  "theme_key": "blush-rose",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#2A1A22",
+    "paper": "#FFF7FA",
+    "accent": "#D4537E",
+    "secondary": "#E8B4C8"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(704) 492-8791",
+    "address": "516 N Graham St, Charlotte 28202",
+    "email": "unvus_nails@yahoo.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
